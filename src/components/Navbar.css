@@ -1,0 +1,39 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid #26344a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    min-height: 70px;
+    background-color: #0b1220;
+}
+.title {
+    color: #F1F5F9;
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-style: italic;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a{
+    color: #94A3B8;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links a :hover{
+    color: #425492;
+}
+.nav-links a :active {
+    color: #868a99;
+    
+}

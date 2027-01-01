@@ -1,0 +1,18 @@
+.about {
+    padding: 80px 20px;
+    background-color: rgb(0, 0, 37);
+}
+.about-description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+.about-title {
+    font-size: 2em;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+.about-content {
+        max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}

@@ -1,0 +1,19 @@
+.skills {
+    padding: 80px 20px;
+    background-color: rgb(15, 0, 32);
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    margin-top: 2rem;
+}
+
+.skills-container span{
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    border: solid black 2px;
+    text-align: center;
+}
